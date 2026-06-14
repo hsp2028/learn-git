@@ -234,4 +234,16 @@ We can also change name of origin using -> git remote rename oldname newname
 
 Directly push the code to the origin main after setting -u (upstream) before.
 
-## 47. 
+## 47. git clone https://github.com/hsp2028/Codsoft.git
+
+It makes a clone to our local memory.
+
+## 49. git fetch 
+
+It get information from remote repo to our local memory only, not to the work area. 
+
+## 48. git pull
+
+It get information from remote repository to our work area.
+
+git pull = git fetch + git merge
